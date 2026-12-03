@@ -1,7 +1,19 @@
-export const metadata = {
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
   title: 'Usługi SEO i tworzenie stron internetowych | SEOMASTERS',
   description: 'Kompleksowe usługi SEO i tworzenie stron internetowych w Next.js. Pozycjonowanie, audyty, content marketing, link building i szybkie strony www.',
+  alternates: { canonical: 'https://seomasters.com.pl/uslugi' },
+  openGraph: { type: 'website', locale: 'pl_PL', url: 'https://seomasters.com.pl/uslugi', title: 'Usługi SEO i tworzenie stron internetowych | SEOMASTERS', description: 'Kompleksowe usługi SEO i tworzenie stron internetowych w Next.js. Pozycjonowanie, audyty, content marketing, link building i szybkie strony www.', siteName: 'SEOMASTERS' },
+  twitter: { card: 'summary_large_image', title: 'Usługi SEO i tworzenie stron internetowych | SEOMASTERS', description: 'Kompleksowe usługi SEO i tworzenie stron internetowych oraz pozycjonowanie.' },
 };
+
+const webServices = [
+  ['Migracja WordPress do Next.js i Astro', '/uslugi/migracja-wordpress-do-nextjs-astro', 'Przeniesienie frontendu przy zachowaniu WordPressa jako panelu redakcyjnego.'],
+  ['Strony internetowe Nuxt', '/uslugi/strony-internetowe-nuxt', 'Nowoczesne serwisy w ekosystemie Vue.'],
+  ['Strony WordPress', '/uslugi/strony-wordpress', 'Witryny z panelem do samodzielnej edycji treści.'],
+  ['Strony headless WordPress', '/uslugi/strony-headless-wordpress', 'WordPress jako CMS połączony z frontendem Next.js lub Astro.'],
+];
 
 const services = [
   {
@@ -49,12 +61,12 @@ export default function UslugiPage() {
       <section className="hero">
         <div className="container">
           <div className="hero-content">
-            <span className="badge">Kompleksowe usługi SEO</span>
-            <h1>Co możemy zrobić<br />dla <span className="highlight">Twojej firmy?</span></h1>
-            <p>Od audytu po pełne pozycjonowanie — dobieramy działania dopasowane do Twoich celów i budżetu.</p>
+            <span className="badge">SEO, content i tworzenie stron</span>
+            <h1>Usuń bariery, które<br />hamują <span className="highlight">wzrost firmy</span></h1>
+            <p>Zacznij od diagnozy. Ustalimy, czy największy potencjał leży w technicznym SEO, treściach, lokalnej widoczności czy nowej stronie.</p>
             <div className="hero-buttons">
-              <a href="/kontakt" className="btn-primary">Bezpłatna wycena</a>
-              <a href="/blog" className="btn-secondary">Nasze artykuły</a>
+              <a href="/kontakt" className="btn-primary">Umów bezpłatną konsultację</a>
+              <a href="#kierunek" className="btn-secondary">Dobierz pierwszy krok</a>
             </div>
           </div>
         </div>
@@ -63,8 +75,8 @@ export default function UslugiPage() {
       {/* SERVICES GRID — same as homepage */}
       <section className="services">
         <div className="container">
-          <div className="section-header">
-            <h2>Nasze usługi</h2>
+          <div className="section-header" id="kierunek">
+            <h2>Wybierz problem, który chcesz rozwiązać</h2>
             <p>SEO, content i szybka strona internetowa — wszystko dla wzrostu Twojej firmy</p>
           </div>
           <div className="services-grid">
@@ -84,17 +96,14 @@ export default function UslugiPage() {
         </div>
       </section>
 
-      {/* STATS — same as homepage */}
-      <section className="stats-bar">
+      <section className="services" aria-labelledby="web-services-title">
         <div className="container">
-          <div className="stats-grid">
-            <div className="stat"><strong>200+</strong><span>Zadowolonych klientów</span></div>
-            <div className="stat"><strong>8 lat</strong><span>Doświadczenia w SEO</span></div>
-            <div className="stat"><strong>95%</strong><span>Klientów poleca nas dalej</span></div>
-            <div className="stat"><strong>TOP3</strong><span>Średnia pozycja fraz</span></div>
-          </div>
+          <div className="section-header"><h2 id="web-services-title">Tworzenie i rozwój stron</h2><p>Dobierz technologię do treści, funkcji i sposobu pracy zespołu.</p></div>
+          <div className="services-grid">{webServices.map(([title, href, desc]) => <article className="service-card" key={href}><h3><a href={href}>{title}</a></h3><p>{desc}</p><a href={href} className="service-link">Poznaj zakres <span aria-hidden="true">→</span></a></article>)}</div>
         </div>
       </section>
+
+      <section className="proof-strip"><div className="container"><p><strong>Przejrzysty zakres</strong><span>Wiesz, co obejmuje zlecenie i jak mierzymy postęp.</span></p><p><strong>Raportowanie</strong><span>Omawiamy widoczność, ruch i wykonane działania.</span></p><p><strong>Bez obietnic pozycji</strong><span>Planujemy pracę na podstawie danych i priorytetów.</span></p></div></section>
 
       {/* CTA — same as homepage */}
       <section className="cta-section">

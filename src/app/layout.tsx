@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import SiteNav from './site-nav';
 
 export const metadata: Metadata = {
   title: {
@@ -26,13 +27,7 @@ export default function RootLayout({
                 style={{ height: '50px', width: 'auto' }}
               />
             </a>
-            <nav>
-              <a href="/">Strona główna</a>
-              <a href="/blog">Blog</a>
-              <a href="/uslugi">Usługi</a>
-              <a href="/narzedzia">Narzędzia</a>
-              <a href="/kontakt">Kontakt</a>
-            </nav>
+            <SiteNav />
             <a href="/kontakt" className="btn-header">Bezpłatna wycena</a>
           </div>
         </header>
@@ -50,25 +45,32 @@ export default function RootLayout({
                     style={{ height: '45px', width: 'auto' }}
                   />
                 </a>
-                <p>Agencja SEO Wałbrzych<br />+48 536 062 842<br />biuro@seomasters.com.pl</p>
+                <div className="footer-company-data">
+                  <span>HBWA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</span>
+                  <span>Św. Mikołaja 8 / 11, 50-125 Wrocław</span>
+                  <span>NIP 8863032168 · REGON 528048541</span>
+                  <a href="tel:+48536062842">+48 536 062 842</a>
+                  <a href="mailto:biuro@seomasters.com.pl">biuro@seomasters.com.pl</a>
+                </div>
               </div>
               <div>
-                <h4>Usługi</h4>
+                <h2 className="footer-heading">Usługi</h2>
                 <a href="/uslugi">Pozycjonowanie stron</a>
                 <a href="/uslugi">Audyty SEO</a>
-                <a href="/tworzenie-stron-internetowych">Tworzenie stron internetowych</a>
+                <a href="/tworzenie-stron-internetowych">Strony internetowe dla przedszkoli</a>
                 <a href="/narzedzia/analiza-contentu">Bezpłatna analiza contentu</a>
               </div>
               <div>
-                <h4>Firma</h4>
+                <h2 className="footer-heading">Firma</h2>
                 <a href="/o-nas">O nas</a>
                 <a href="/blog">Blog</a>
                 <a href="/narzedzia">Narzędzia</a>
                 <a href="/kontakt">Kontakt</a>
+                <a href="/polityka-prywatnosci">Polityka prywatności</a>
               </div>
             </div>
             <div className="footer-bottom">
-              <p>© {new Date().getFullYear()} SEOMASTERS. Wszelkie prawa zastrzeżone.</p>
+              <p>© {new Date().getFullYear()} HBWA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ (SEOMASTERS). Wszelkie prawa zastrzeżone.</p>
             </div>
           </div>
         </footer>

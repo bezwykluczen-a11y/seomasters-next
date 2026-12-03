@@ -9,14 +9,14 @@ export default function ONasPage() {
       <div className="container">
         <div className="page-header">
           <h1>O nas</h1>
-          <p>Jesteśmy agencją SEO z Wałbrzycha, która od 8 lat pomaga firmom zdobywać klientów z Google.</p>
+          <p>Pomagamy firmom rozwijać widoczność w Google przez SEO, treści i techniczne usprawnienia stron.</p>
         </div>
 
         <div className="content-grid">
           <div className="content-block">
             <h2>Kim jesteśmy?</h2>
-            <p>SEOMASTERS to zespół doświadczonych specjalistów SEO, copywriterów i ekspertów Google Ads. Działamy od 2016 roku i przez ten czas pomogliśmy ponad 200 firmom zwiększyć widoczność w wyszukiwarce.</p>
-            <p>Nie wierzymy w magiczne sztuczki ani obietnice bez pokrycia. Pracujemy systematycznie, transparentnie i zgodnie z wytycznymi Google — bo tylko tak osiąga się trwałe wyniki.</p>
+            <p>SEOMASTERS to marka HBWA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ. Łączymy SEO, treści i rozwój stron, aby plan widoczności uwzględniał zarówno wyszukiwarkę, jak i ścieżkę klienta na stronie.</p>
+            <p>Zaczynamy od sytuacji firmy i danych dostępnych dla serwisu. Ustalamy priorytety, zakres oraz sposób mierzenia postępu. Nie obiecujemy pozycji, na które wpływają również konkurencja i zmiany algorytmów.</p>
           </div>
 
           <div className="content-block">
@@ -39,6 +39,7 @@ export default function ONasPage() {
             </div>
           </div>
         </div>
+        <section className="about-cta"><h2>Masz konkretny cel do osiągnięcia?</h2><p>Opisz wyzwanie, a wskażemy sensowny pierwszy krok.</p><a href="/kontakt" className="btn-header">Porozmawiajmy</a></section>
       </div>
     </div>
   );

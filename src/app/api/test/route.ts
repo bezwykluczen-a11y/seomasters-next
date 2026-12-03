@@ -1,15 +1,8 @@
 import { NextResponse } from 'next/server';
 
-export async function GET() {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_WORDPRESS_API_URL}/posts?_embed&per_page=3`
+export function GET() {
+  return NextResponse.json(
+    { error: 'Endpoint diagnostyczny jest wyłączony.' },
+    { status: 404, headers: { 'Cache-Control': 'no-store' } },
   );
-  const posts = await res.json();
-  
-  return NextResponse.json({ 
-    posts: posts.map((post: any) => ({ 
-      title: post.title.rendered,
-      slug: post.slug,
-    }))
-  });
 }
