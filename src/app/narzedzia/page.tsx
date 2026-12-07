@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Narzędzia SEO',
-  description: 'Darmowe narzędzia SEO – sprawdź pozycję swojej strony w Google.',
+  description: 'Darmowe narzędzia SEO: sprawdź pozycje w Google i podstawowe elementy contentu swojej strony.',
 };
 
 export default function NarzedziaPage() {
@@ -86,6 +86,12 @@ export default function NarzedziaPage() {
           <div className="tool-icon">📊</div>
           <h2>Sprawdzanie pozycji w Google</h2>
           <p>Wpisz domenę i listę fraz, aby sprawdzić na których pozycjach pojawia się Twoja strona w wynikach Google.</p>
+          <span className="tool-badge">✓ Darmowe</span>
+        </a>
+        <a href="/narzedzia/analiza-contentu" className="tool-card">
+          <div className="tool-icon">✍️</div>
+          <h2>Bezpłatna analiza contentu</h2>
+          <p>Sprawdź podstawowe elementy treści, nagłówki i metadane swojej strony, a następnie przejrzyj konkretne wskazówki do poprawy.</p>
           <span className="tool-badge">✓ Darmowe</span>
         </a>
       </div>

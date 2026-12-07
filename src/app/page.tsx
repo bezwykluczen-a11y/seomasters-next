@@ -49,9 +49,9 @@ export default function HomePage() {
               <p>Planujemy treści pod pytania klientów i intencje wyszukiwania, z jasnym kolejnym krokiem.</p>
             </div>
             <div className="service-card">
-              <div className="service-icon">💻</div>
-              <h3>Tworzenie stron internetowych</h3>
-              <p>Projektujemy strukturę i ścieżki kontaktu, a potem wdrażamy szybki serwis przygotowany pod SEO.</p>
+              <div className="service-icon">🛒</div>
+              <h3>SEO dla e-commerce</h3>
+              <p>Porządkujemy kategorie, produkty i linkowanie, aby sklep łatwiej trafiał do klientów szukających konkretnych ofert.</p>
             </div>
             <div className="service-card">
               <div className="service-icon">🔗</div>

@@ -22,7 +22,7 @@ export default function RootLayout({
           <div className="container">
             <a href="/" className="logo">
               <img
-                src="https://cms.seomasters.com.pl/wp-content/uploads/2025/04/logo-seomasters.png"
+                src="/logo-seomasters.png"
                 alt="SEOMASTERS"
                 style={{ height: '50px', width: 'auto' }}
               />
@@ -40,7 +40,7 @@ export default function RootLayout({
               <div>
                 <a href="/" className="logo">
                   <img
-                    src="https://cms.seomasters.com.pl/wp-content/uploads/2025/04/logo-seomasters.png"
+                    src="/logo-seomasters.png"
                     alt="SEOMASTERS"
                     style={{ height: '45px', width: 'auto' }}
                   />
@@ -58,7 +58,7 @@ export default function RootLayout({
                 <a href="/uslugi">Pozycjonowanie stron</a>
                 <a href="/uslugi">Audyty SEO</a>
                 <a href="/tworzenie-stron-internetowych">Strony internetowe dla przedszkoli</a>
-                <a href="/narzedzia/analiza-contentu">Bezpłatna analiza contentu</a>
+                <a href="/branze">Branże</a>
               </div>
               <div>
                 <h2 className="footer-heading">Firma</h2>

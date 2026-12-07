@@ -85,41 +85,6 @@ const processSteps = [
   ['Dalszy rozwój', 'Po starcie możemy rozwijać treści, dodawać funkcje i porządkować stronę wraz ze zmianami w firmie.'],
 ];
 
-const faqItems = [
-  {
-    q: 'Czy strona internetowa to dobry sposób na reklamę firmy z niewielkiej miejscowości?',
-    a: 'Tak. Nawet firmy z niewielkich ośrodków miejskich mogą pozyskiwać klientów z kraju i zagranicy dzięki nowoczesnej i responsywnej stronie internetowej.',
-  },
-  {
-    q: 'Ile kosztuje stworzenie strony internetowej?',
-    a: 'Nie obowiązuje jedna stawka dla każdego rodzaju projektu. Ceny najprostszych stron zaczynają się już od 1 tys. zł. Koszt przygotowania strony może się również różnić w zależności od zastosowanej technologii, wielkości witryny i charakteru branży.',
-  },
-  {
-    q: 'Czy można zamówić u Państwa stronę internetową bez konieczności osobistego spotkania?',
-    a: 'Współpraca realizowana jest w formie zdalnej, na życzenie również przyjeżdżamy do klienta.',
-  },
-  {
-    q: 'Ile czasu trwa stworzenie strony internetowej?',
-    a: 'Czas realizacji zamówienia zależy od wielkości serwisu, zastosowanej technologii i planowanych integracji. Prostsze projekty tworzymy nawet w kilka dni, podczas gdy stworzenie skomplikowanego serwisu może potrwać znacznie dłużej.',
-  },
-  {
-    q: 'Czy witryna będzie responsywna?',
-    a: 'Tak. Tworzone strony są dostosowane do urządzeń mobilnych, tabletów i komputerów. Ich wygląd oraz działanie sprawdzamy na różnych rozmiarach ekranu.',
-  },
-  {
-    q: 'Czy klient otrzymuje dostęp do panelu administracyjnego serwisu?',
-    a: 'Jeśli projekt przewiduje stworzenie panelu CMS, klient otrzymuje pełne dane dostępowe do serwisu oraz instrukcję, w jaki sposób może korzystać z tego panelu.',
-  },
-  {
-    q: 'Czy możliwa jest rozbudowa serwisu o sklep internetowy?',
-    a: 'Możliwość rozbudowy zależy od technologii i architektury serwisu. Już na etapie projektu warto zaplanować możliwość rozbudowy strony o obsługę zamówień i integrację z operatorem płatności.',
-  },
-  {
-    q: 'Czy strona będzie mogła być rozbudowywana?',
-    a: 'Oczywiście. Dla naszych klientów tworzymy strony internetowe w technologiach umożliwiających dalszy rozwój serwisu.',
-  },
-];
-
 function Fact({ label, value }: { label: string; value: string }) {
   return (
     <div className="city-fact">
@@ -134,7 +99,7 @@ export default function CityLandingPage({ city }: Props) {
     ? 'miasto na prawach powiatu'
     : `powiat ${city.district}`;
 
-  const faq = faqItems;
+  const faq = city.faq;
   const pageUrl = cityUrl(city.slug);
 
   const serviceSchema = {

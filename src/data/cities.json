@@ -2528,7 +2528,7 @@
         "text": "Katalog, parametry i możliwość zamówienia. Strona może łączyć sprzedaż w mieście z wysyłką do innych regionów."
       },
       {
-        "title": "Gospodarstwo lub firma rolna",
+        "title": "Rolnik, producent rolny lub lokalny dostawca żywności",
         "text": "Opis produktów, parametrów i warunków zamówienia. Strona powinna ułatwiać kontakt klientom biznesowym i odbiorcom indywidualnym."
       }
     ],
@@ -2538,8 +2538,8 @@
         "a": "Tak. Pracujemy z firmami z Gostynia, Krobii, Dolsku, Krzywinia, Borku Wielkopolskiego i Pogorzeli. Współpraca jest zdalna, a spotkania organizujemy online."
       },
       {
-        "q": "Czy strona firmy rolnej musi mieć katalog produktów?",
-        "a": "Jeśli klienci wybierają produkty na podstawie parametrów, katalog skraca drogę do zapytania. Zakres zależy od liczby produktów i sposobu sprzedaży."
+        "q": "Jak rolnik, producent rolny lub lokalny dostawca żywności może promować swoje produkty w internecie?",
+        "a": "Warto opisać rodzaje produktów, sezonową dostępność, sposób sprzedaży oraz odbioru lub dostawy. Rolnik może przedstawić uprawy lub hodowlę, producent żywności — na przykład sery i jogurty, a dostawca — zasady zaopatrzenia sklepów lub gastronomii. Przy szerokim asortymencie katalog ułatwia wybór; przy kilku produktach wystarczy ich czytelna prezentacja i kontakt."
       },
       {
         "q": "Czy mała firma z Gostynia potrzebuje strony?",
@@ -2547,7 +2547,7 @@
       }
     ],
     "metaTitle": "Strony internetowe — Gostyń",
-    "metaDescription": "Strony internetowe dla firm z Gostynia i okolic. Projekt strony usługowej, rolnej lub lokalnej — współpraca zdalna.",
+    "metaDescription": "Strony internetowe dla usług, handlu i lokalnych producentów z Gostynia. Przejrzysta oferta i wygodny kontakt z klientami z okolicy.",
     "status": "published",
     "researchDate": "2026-12-01",
     "sourceUrl": "https://maszwww.pl/tworzenie-stron-internetowych-gostyn/"
@@ -19060,5 +19060,995 @@
     "status": "published",
     "researchDate": "2026-12-01",
     "sourceUrl": "https://maszwww.pl/tworzenie-stron-internetowych-barczewo/"
+  },
+{
+    "name": "Nowogród Bobrzański",
+    "slug": "nowogrod-bobrzanski",
+    "region": "lubuskie",
+    "district": "zielonogórski",
+    "commune": "Nowogród Bobrzański",
+    "lat": 51.8028,
+    "lng": 15.2357,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Nowogród Bobrzański i okolice",
+    "nearbyBig": "Zielona Góra",
+    "nearbyBigDistance": 23,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Zielona Góra",
+    "nearby": [
+      {
+        "name": "Żary",
+        "slug": "zary",
+        "distance": 20
+      },
+      {
+        "name": "Zielona Góra",
+        "slug": "zielona-gora",
+        "distance": 23
+      },
+      {
+        "name": "Żagań",
+        "slug": "zagan",
+        "distance": 24
+      },
+      {
+        "name": "Kożuchów",
+        "slug": null,
+        "distance": 30
+      },
+      {
+        "name": "Lubsko",
+        "slug": null,
+        "distance": 33
+      },
+      {
+        "name": "Nowa Sól",
+        "slug": null,
+        "distance": 42
+      }
+    ],
+    "intro": "Nowogród Bobrzański leży nad Bobrem, a rzeka wyraźnie dzieli układ miasta. Dla lokalnej firmy ważne jest więc szybkie pokazanie, gdzie przyjmuje klientów, jaki obszar obsługuje i jak się z nią skontaktować.",
+    "localContext": "Nowogród Bobrzański jest siedzibą gminy w powiecie zielonogórskim. Miasto powstało w obecnych granicach w 1988 roku z połączenia dwóch sąsiadujących części: Nowogrodu Bobrzańskiego i Krzystkowic. Przez miejscowość przepływa Bóbr, a w skali gminy ważne są także lasy i doliny rzeczne. Te elementy mogą pomóc opisać kontekst miejsca, ale nie powinny zastępować konkretnych informacji o ofercie firmy.",
+    "businessFocus": "Firmy z Nowogrodu Bobrzańskiego mogą obsługiwać klientów zarówno z miasta, jak i z rozproszonych miejscowości gminy. Strona powinna jasno podać adres lub obszar dojazdu, godziny, zakres usług i sposób uzyskania wyceny. Dla małych zespołów przydatna jest prosta edycja cennika, oferty i komunikatów sezonowych.",
+    "sectors": [
+      {
+        "title": "Usługi z dojazdem",
+        "text": "Zakres prac i granice dojazdu warto pokazać obok siebie. Klient z okolicznej miejscowości od razu sprawdzi, czy może zamówić usługę i jak przygotować zapytanie."
+      },
+      {
+        "title": "Handel i lokalna obsługa",
+        "text": "Godziny, lokalizacja, asortyment i aktualne informacje powinny być łatwe do znalezienia na telefonie, także dla osób przejeżdżających przez miasto."
+      },
+      {
+        "title": "Turystyka nad Bobrem",
+        "text": "Jeśli oferta firmy rzeczywiście wiąże się z rzeką lub wypoczynkiem, strona może połączyć opis usługi z zasadami korzystania, dojazdem i sezonową dostępnością."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Firma usługowa z Nowogrodu Bobrzańskiego",
+        "text": "Lista usług, obszar działania i krótki formularz pomagają zebrać komplet informacji przed oddzwonieniem."
+      },
+      {
+        "title": "Punkt handlowy w mieście",
+        "text": "Mapa dojazdu, godziny i aktualna oferta ograniczają niepewność przed wizytą."
+      },
+      {
+        "title": "Oferta rekreacyjna nad Bobrem",
+        "text": "Opis warunków, sezonu i rezerwacji pomaga zaplanować przyjazd bez obiecywania funkcji, których firma nie używa."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Jak ułatwić klientowi zamówienie wyceny remontu, naprawy lub innej usługi z dojazdem?",
+        "a": "Opisz osobno główne rodzaje prac i obszar obsługi, a w formularzu poproś o miejscowość, zakres zadania i oczekiwany termin. Możliwość dołączenia zdjęć pomaga wstępnie ocenić zlecenie, zanim firma oddzwoni."
+      },
+      {
+        "q": "Co pokazać na stronie lokalnego sklepu, który nie prowadzi sprzedaży online?",
+        "a": "Podaj godziny, lokalizację, główne grupy produktów i sposób sprawdzenia dostępności. Jeśli asortyment często się zmienia, publikuj tylko informacje, które zespół może regularnie aktualizować."
+      },
+      {
+        "q": "Jak przedstawić noclegi lub ofertę aktywnego wypoczynku, żeby gość mógł zaplanować przyjazd?",
+        "a": "Zbierz w jednym miejscu sezon dostępności, wyposażenie, zasady rezerwacji, ceny lub sposób ich uzyskania oraz wskazówki dojazdu. Własne zdjęcia i jasny kontakt pomagają ocenić ofertę przed wyjazdem."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Nowogród Bobrzański",
+    "metaDescription": "Strony internetowe dla firm z Nowogrodu Bobrzańskiego: oferta, obszar dojazdu i kontakt z klientami z gminy.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://nowogrodbobrz.pl/polozenie-gminy/"
+  },
+  {
+    "name": "Żagań",
+    "slug": "zagan",
+    "region": "lubuskie",
+    "district": "żagański",
+    "commune": "Żagań",
+    "lat": 51.6177,
+    "lng": 15.3149,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Żagań i okolice",
+    "nearbyBig": "Zielona Góra",
+    "nearbyBigDistance": 40,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Zielona Góra",
+    "nearby": [
+      {
+        "name": "Żary",
+        "slug": "zary",
+        "distance": 12
+      },
+      {
+        "name": "Nowogród Bobrzański",
+        "slug": "nowogrod-bobrzanski",
+        "distance": 24
+      },
+      {
+        "name": "Iłowa",
+        "slug": null,
+        "distance": 20
+      },
+      {
+        "name": "Szprotawa",
+        "slug": null,
+        "distance": 20
+      },
+      {
+        "name": "Kożuchów",
+        "slug": null,
+        "distance": 31
+      },
+      {
+        "name": "Zielona Góra",
+        "slug": "zielona-gora",
+        "distance": 40
+      }
+    ],
+    "intro": "Żagań łączy codzienne usługi miejskie z ruchem osób odwiedzających historyczne centrum i zespół pałacowo-parkowy. Strona firmy powinna od razu rozdzielać ofertę dla mieszkańców od informacji potrzebnych gościom.",
+    "localContext": "Żagań jest siedzibą gminy miejskiej i powiatu żagańskiego. Przez miasto przepływa Bóbr, a rozpoznawalnym punktem jest barokowy pałac otoczony parkiem krajobrazowym. Dla lokalnych firm to kontekst, który można wykorzystać tylko wtedy, gdy ma związek z ich działalnością; najważniejsze pozostają zakres usług, dostępność i wiarygodne informacje.",
+    "businessFocus": "Oferta w Żaganiu może kierować do różnych odbiorców: mieszkańców, firm z powiatu i osób przyjezdnych. Dobre menu strony prowadzi każdą z tych grup do konkretu — cennika, zakresu prac, rezerwacji lub kontaktu — zamiast mieszać wszystkie komunikaty w jednym bloku.",
+    "sectors": [
+      {
+        "title": "Usługi dla mieszkańców i firm",
+        "text": "Podział oferty na czytelne kategorie ułatwia znalezienie właściwej usługi i pozwala opisać różne zasady współpracy."
+      },
+      {
+        "title": "Gastronomia i noclegi",
+        "text": "Aktualne godziny, menu, lokalizacja i sposób rezerwacji pomagają zaplanować wizytę, szczególnie gdy klient jest w drodze."
+      },
+      {
+        "title": "Rzemiosło i wykonawcy",
+        "text": "Zakres realizacji, materiały i przykłady pracy powinny pokazywać, czego klient może oczekiwać, bez przypisywania firmie niepotwierdzonych realizacji."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Firma usługowa z Żagania",
+        "text": "Sekcja obszaru działania może jasno odróżnić obsługę w mieście od dojazdu do okolicznych gmin."
+      },
+      {
+        "title": "Obiekt przyjmujący gości",
+        "text": "Zdjęcia, lokalizacja, dostępność i kontakt powinny być czytelne na telefonie, bez konieczności szukania informacji w kilku serwisach."
+      },
+      {
+        "title": "Wykonawca prac lokalnych",
+        "text": "Krótki opis procesu i formularz z miejscem na zakres zlecenia pomagają przygotować rozmowę o wycenie."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Czy strona firmy z Żagania powinna uwzględniać odwiedzających miasto?",
+        "a": "Jeśli firma obsługuje gości lub turystów, warto wyraźnie podać godziny, lokalizację i dostępność. W przypadku usług kierowanych do mieszkańców lepiej skupić stronę na ich konkretnych potrzebach."
+      },
+      {
+        "q": "Jak opisać zasięg usług poza Żaganiem?",
+        "a": "Podaj miejscowości lub obszar, do którego firma rzeczywiście dojeżdża. Taki opis jest użyteczniejszy niż ogólna deklaracja obsługi całego regionu."
+      },
+      {
+        "q": "Czy mogę pokazać realizacje z Żagania?",
+        "a": "Tak, jeśli są to prawdziwe projekty i masz zgodę na ich publikację. Warto opisać zakres wykonanych prac oraz rolę firmy, nie tylko dodać zdjęcie."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Żagań",
+    "metaDescription": "Strona firmy z Żagania z czytelnym zakresem usług, informacjami dla mieszkańców i kontaktem dla gości.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://urzadmiasta.zagan.pl/atrakcje/860"
+  },
+  {
+    "name": "Piekoszów",
+    "slug": "piekoszow",
+    "region": "świętokrzyskie",
+    "district": "kielecki",
+    "commune": "Piekoszów",
+    "lat": 50.8807,
+    "lng": 20.4643,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Piekoszów i gmina",
+    "nearbyBig": "Kielce",
+    "nearbyBigDistance": 12,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Kielce",
+    "nearby": [
+      {
+        "name": "Kielce",
+        "slug": "kielce",
+        "distance": 12
+      },
+      {
+        "name": "Chęciny",
+        "slug": null,
+        "distance": 14
+      },
+      {
+        "name": "Morawica",
+        "slug": null,
+        "distance": 18
+      },
+      {
+        "name": "Pierzchnica",
+        "slug": "pierzchnica",
+        "distance": 25
+      },
+      {
+        "name": "Łopuszno",
+        "slug": null,
+        "distance": 27
+      },
+      {
+        "name": "Małogoszcz",
+        "slug": null,
+        "distance": 29
+      }
+    ],
+    "intro": "Piekoszów leży blisko Kielc, ale obsługuje także mieszkańców okolicznych sołectw. Strona lokalnej firmy powinna jasno pokazywać, czy działa w punkcie, przyjmuje po umówieniu, czy dojeżdża do klienta.",
+    "localContext": "Piekoszów jest miastem i siedzibą gminy miejsko-wiejskiej w powiecie kieleckim. Gmina leży na zachodnim skraju Gór Świętokrzyskich, w sąsiedztwie Kielc, a jej obszar obejmuje także liczne sołectwa. W lokalnym opisie przydaje się więc konkretna informacja o zasięgu obsługi, zamiast zakładać, że każdy klient znajduje się w centrum miasta.",
+    "businessFocus": "Ważnym elementem strony dla firmy z Piekoszowa jest odpowiedź na pytanie o dojazd, terminy i obszar obsługi. Dla wykonawców i specjalistów przydatna będzie krótka ścieżka zapytania; dla punktów stacjonarnych — mapa, godziny i jasne zasady wizyty.",
+    "sectors": [
+      {
+        "title": "Usługi mobilne i wykonawcze",
+        "text": "Zakres prac, obszar dojazdu i sposób zgłoszenia pomagają klientom z Piekoszowa oraz pobliskich miejscowości ocenić, czy oferta jest dla nich."
+      },
+      {
+        "title": "Gabinety i usługi umawiane",
+        "text": "Informacje o specjalizacji, dostępności, przygotowaniu do wizyty i kontakcie powinny być widoczne bez przewijania kilku stron."
+      },
+      {
+        "title": "Firmy obsługujące Kielce i okolice",
+        "text": "Jeśli firma rzeczywiście pracuje w kilku gminach, osobna mapa zasięgu i proste zasady dojazdu ułatwiają kwalifikację zapytań."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Ekipa budowlana z Piekoszowa",
+        "text": "Zakres robót, etapy i zdjęcia własnych realizacji pomagają klientowi przygotować konkretne zapytanie."
+      },
+      {
+        "title": "Specjalista przyjmujący po umówieniu",
+        "text": "Dostępne terminy i informacje organizacyjne zmniejszają liczbę pytań przed pierwszą wizytą."
+      },
+      {
+        "title": "Serwis z dojazdem",
+        "text": "Formularz może zebrać lokalizację, rodzaj problemu i preferowany termin, zanim firma oddzwoni."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Czy na stronie trzeba wymienić wszystkie miejscowości obsługiwane z Piekoszowa?",
+        "a": "Warto wskazać rzeczywisty zasięg, szczególnie gdy dojazd wpływa na termin lub koszt usługi. Jeśli obszar się zmienia, lepiej opisać go kategoriami i regularnie aktualizować."
+      },
+      {
+        "q": "Jak pokazać, że firma przyjmuje w Piekoszowie, ale dojeżdża do Kielc?",
+        "a": "Rozdziel informacje o punkcie stacjonarnym i obszarze dojazdu. Dodaj osobne dane o godzinach, umawianiu wizyt oraz warunkach obsługi poza miastem."
+      },
+      {
+        "q": "Czy można zacząć od prostej strony usługowej?",
+        "a": "Tak. Najpierw wystarczą konkretna oferta, przykładowy przebieg współpracy, kontakt i podstawowe informacje organizacyjne. Rozbudowę można zaplanować później."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Piekoszów",
+    "metaDescription": "Strony dla firm z Piekoszowa i gminy: przedstaw ofertę, dojazd do klienta i sposób umówienia wizyty.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://piekoszow.pl/asp/informacje%2C24%2C%2C1"
+  },
+  {
+    "name": "Pierzchnica",
+    "slug": "pierzchnica",
+    "region": "świętokrzyskie",
+    "district": "kielecki",
+    "commune": "Pierzchnica",
+    "lat": 50.6978,
+    "lng": 20.7542,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Pierzchnica i okolice",
+    "nearbyBig": "Kielce",
+    "nearbyBigDistance": 21,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Kielce",
+    "nearby": [
+      {
+        "name": "Kielce",
+        "slug": "kielce",
+        "distance": 21
+      },
+      {
+        "name": "Piekoszów",
+        "slug": "piekoszow",
+        "distance": 25
+      },
+      {
+        "name": "Chmielnik",
+        "slug": null,
+        "distance": 16
+      },
+      {
+        "name": "Morawica",
+        "slug": null,
+        "distance": 18
+      },
+      {
+        "name": "Daleszyce",
+        "slug": null,
+        "distance": 17
+      },
+      {
+        "name": "Busko-Zdrój",
+        "slug": null,
+        "distance": 32
+      }
+    ],
+    "intro": "Pierzchnica jest niewielkim ośrodkiem miejskim w centralnej części województwa świętokrzyskiego. Dla lokalnych usług ważne jest połączenie informacji o miejscu przyjęć z czytelnym opisem obsługi mieszkańców okolicznych miejscowości.",
+    "localContext": "Pierzchnica jest siedzibą miasta i gminy w powiecie kieleckim. Gmina leży w centralnej części województwa świętokrzyskiego, między obszarem Gór Świętokrzyskich a Niecką Nidziańską; w jej krajobrazie istotna jest między innymi rzeczka Pierzchnianka. Strona firmy może podać lokalny kontekst i praktyczne wskazówki, ale powinna opierać się na sprawdzonych danych samego przedsiębiorstwa.",
+    "businessFocus": "Przedsiębiorstwa z Pierzchnicy mogą działać w kilku miejscowościach gminy, dlatego warto jasno opisać teren obsługi, sposób umówienia i możliwy czas odpowiedzi. Przy usługach specjalistycznych przydadzą się kwalifikacje, zakres wizyty oraz informacja, co przygotować przed kontaktem.",
+    "sectors": [
+      {
+        "title": "Usługi umawiane",
+        "text": "Opis przebiegu wizyty, dostępności i kontaktu pomaga klientowi przygotować się jeszcze przed telefonem."
+      },
+      {
+        "title": "Prace w gminie i okolicach",
+        "text": "Wykonawca może rozdzielić prace realizowane w punkcie od zleceń z dojazdem, z jasnym wskazaniem obszaru."
+      },
+      {
+        "title": "Lokalny handel i rzemiosło",
+        "text": "Godziny, oferta, dostępność produktów i aktualne ogłoszenia powinny być łatwe do sprawdzenia na urządzeniu mobilnym."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Gabinet lub pracownia",
+        "text": "Zakres usług, informacja o zapisie i krótki opis przygotowania do spotkania ograniczają niepewność nowych klientów."
+      },
+      {
+        "title": "Firma dojeżdżająca do klienta",
+        "text": "Mapa zasięgu i formularz z miejscem na lokalizację zlecenia pomagają szybko określić możliwość obsługi."
+      },
+      {
+        "title": "Punkt sprzedaży",
+        "text": "Aktualne godziny, adres i zapytanie o dostępność to praktyczne elementy dla osób z miasta i okolicznych sołectw."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Jak firma z Pierzchnicy może opisać obsługę okolicznych miejscowości?",
+        "a": "Wystarczy podać miejscowości lub obszar, w którym firma faktycznie przyjmuje zlecenia. Jeśli dojazd zależy od rodzaju usługi, opisz tę różnicę wprost."
+      },
+      {
+        "q": "Czy strona może ułatwić umawianie wizyt bez systemu rezerwacji?",
+        "a": "Tak. Można podać telefon, godziny kontaktu i formularz z preferowanym terminem. Rezerwację online warto dodawać dopiero wtedy, gdy firma rzeczywiście będzie ją obsługiwać."
+      },
+      {
+        "q": "Co powinno znaleźć się na stronie małego gabinetu?",
+        "a": "Najważniejsze są zakres usług, kwalifikacje, zasady wizyt, lokalizacja i prosty kontakt. Wrażliwe informacje o zdrowiu nie powinny być zbierane w zwykłym formularzu bez odpowiedniego procesu."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Pierzchnica",
+    "metaDescription": "Strona firmy z Pierzchnicy z informacjami o lokalnej obsłudze, ofercie i kontakcie.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://www.pierzchnica.pl/kategorie/charakterystyka_obszaru"
+  },
+  {
+    "name": "Człuchów",
+    "slug": "czluchow",
+    "region": "pomorskie",
+    "district": "człuchowski",
+    "commune": "Człuchów",
+    "lat": 53.6672,
+    "lng": 17.3589,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Człuchów i okolice",
+    "nearbyBig": "Chojnice",
+    "nearbyBigDistance": 14,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Gdańsk",
+    "nearby": [
+      {
+        "name": "Chojnice",
+        "slug": "chojnice",
+        "distance": 14
+      },
+      {
+        "name": "Debrzno",
+        "slug": "debrzno",
+        "distance": 20
+      },
+      {
+        "name": "Kamień Krajeński",
+        "slug": "kamien-krajenski",
+        "distance": 18
+      },
+      {
+        "name": "Tuchola",
+        "slug": "tuchola",
+        "distance": 37
+      },
+      {
+        "name": "Złotów",
+        "slug": "zlotow",
+        "distance": 41
+      },
+      {
+        "name": "Brusy",
+        "slug": "brusy",
+        "distance": 39
+      }
+    ],
+    "intro": "Człuchów łączy codzienne funkcje miasta powiatowego z ofertą wypoczynkową nad lokalnymi jeziorami. Strona firmy powinna wyjaśniać, czy kieruje ofertę do mieszkańców, przyjezdnych, czy do obu tych grup.",
+    "localContext": "Człuchów leży w województwie pomorskim i jest siedzibą powiatu człuchowskiego. Miejska informacja turystyczna wskazuje między innymi Jezioro Rychnowskie, plażę i promenadę jako elementy lokalnej oferty wypoczynkowej. Firmy z branży usługowej, gastronomicznej i noclegowej mogą podać praktyczne szczegóły pobytu, natomiast pozostałe powinny skupić się na własnej specjalizacji.",
+    "businessFocus": "W Człuchowie część klientów szuka usług przez cały rok, a część trafia do miasta przy okazji wypoczynku. Aktualne godziny, sezonowe zmiany oferty, lokalizacja i szybki kontakt pozwalają obsłużyć oba scenariusze bez tworzenia osobnych, powielonych stron.",
+    "sectors": [
+      {
+        "title": "Noclegi i rekreacja",
+        "text": "Dostępność, zasady rezerwacji, dojazd i wyposażenie warto opisać w jednym miejscu, z myślą o osobach planujących pobyt na telefonie."
+      },
+      {
+        "title": "Usługi lokalne",
+        "text": "Klient powinien zobaczyć zakres, obszar dojazdu i najkrótszą drogę do wyceny, bez konieczności domyślania się dostępnych terminów."
+      },
+      {
+        "title": "Gastronomia i handel",
+        "text": "Menu lub asortyment, godziny otwarcia i sezonowe komunikaty pomagają podjąć decyzję przed wizytą."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Obiekt przy Jeziorze Rychnowskim",
+        "text": "Strona może pokazać faktyczne udogodnienia, zasady pobytu i aktualny sposób rezerwacji, bez obiecywania atrakcji, których firma nie oferuje."
+      },
+      {
+        "title": "Usługa serwisowa w powiecie",
+        "text": "Opis zasięgu i lista danych potrzebnych do zgłoszenia skracają drogę od wyszukania wykonawcy do rozmowy."
+      },
+      {
+        "title": "Restauracja w mieście",
+        "text": "Czytelne menu, godziny i kontakt są ważniejsze niż długi opis historii lokalu."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Czy firma z Człuchowa powinna promować także ofertę sezonową?",
+        "a": "Jeśli sezon wpływa na dostępność lub zakres usług, warto pokazać osobny, aktualizowany komunikat. Stała oferta powinna pozostać łatwa do znalezienia przez cały rok."
+      },
+      {
+        "q": "Jak ułatwić kontakt osobom odwiedzającym miasto?",
+        "a": "Pokaż adres, godziny, telefon i praktyczne zasady wizyty. Jeżeli firma przyjmuje rezerwacje, opisz dokładnie sposób ich potwierdzenia."
+      },
+      {
+        "q": "Czy strona musi mieć rezerwację online?",
+        "a": "Nie. Przy mniejszej liczbie zapytań wystarczy telefon lub formularz. System rezerwacji ma sens, jeśli firma ma proces i zasoby do obsługi terminów online."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Człuchów",
+    "metaDescription": "Strony dla firm z Człuchowa: oferta całoroczna, aktualności sezonowe i szybki kontakt.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://www.czluchow.eu/index.php/walory-przyrodnicze"
+  },
+  {
+    "name": "Kamień Krajeński",
+    "slug": "kamien-krajenski",
+    "region": "kujawsko-pomorskie",
+    "district": "sępoleński",
+    "commune": "Kamień Krajeński",
+    "lat": 53.5337,
+    "lng": 17.5208,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Kamień Krajeński i Krajna",
+    "nearbyBig": "Chojnice",
+    "nearbyBigDistance": 18,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Bydgoszcz",
+    "nearby": [
+      {
+        "name": "Chojnice",
+        "slug": "chojnice",
+        "distance": 18
+      },
+      {
+        "name": "Człuchów",
+        "slug": "czluchow",
+        "distance": 18
+      },
+      {
+        "name": "Sępólno Krajeńskie",
+        "slug": "sepolno-krajenskie",
+        "distance": 16
+      },
+      {
+        "name": "Debrzno",
+        "slug": "debrzno",
+        "distance": 17
+      },
+      {
+        "name": "Tuchola",
+        "slug": "tuchola",
+        "distance": 31
+      },
+      {
+        "name": "Złotów",
+        "slug": "zlotow",
+        "distance": 35
+      }
+    ],
+    "intro": "Kamień Krajeński leży na styku gminnych, powiatowych i wojewódzkich tras północnej Krajny. Firmom obsługującym kilka miejscowości pomaga strona, która jasno oddziela lokalizację od zasięgu dojazdu.",
+    "localContext": "Kamień Krajeński jest miastem i siedzibą gminy miejsko-wiejskiej w powiecie sępoleńskim. Oficjalna informacja gminna wskazuje położenie w północno-zachodniej części województwa kujawsko-pomorskiego oraz sąsiedztwo gmin Chojnice, Sępólno Krajeńskie, Debrzno i Człuchów. Na terenie gminy znajdują się jeziora i obszary Krajeńskiego Parku Krajobrazowego.",
+    "businessFocus": "Dla firmy z Kamienia Krajeńskiego warto precyzyjnie opisać, czy przyjmuje w mieście, dojeżdża do okolicznych gmin, czy działa w całym powiecie. Klient powinien od razu poznać zakres usługi, warunki dojazdu i informacje potrzebne do przygotowania zapytania.",
+    "sectors": [
+      {
+        "title": "Usługi na obszarze kilku gmin",
+        "text": "Mapa zasięgu i przykłady typowych zleceń pomagają od razu sprawdzić, czy firma dojeżdża do konkretnej miejscowości."
+      },
+      {
+        "title": "Agroturystyka i wypoczynek",
+        "text": "Jeśli firma przyjmuje gości, niech strona podaje dostępne terminy, wyposażenie, zasady pobytu i rzeczywiste położenie obiektu."
+      },
+      {
+        "title": "Rolnictwo, handel i rzemiosło",
+        "text": "Katalog produktów, sezonowość i sposób składania zapytań są bardziej użyteczne niż ogólna prezentacja całej działalności."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Wykonawca obsługujący Krajnę",
+        "text": "Opis dojazdu i formularz z miejscem na lokalizację inwestycji pomagają wcześniej ustalić możliwość realizacji."
+      },
+      {
+        "title": "Gospodarstwo przyjmujące gości",
+        "text": "Informacje o dostępności, wyposażeniu i okolicy można uporządkować tak, aby klient nie musiał kontaktować się w sprawie podstawowych szczegółów."
+      },
+      {
+        "title": "Lokalny producent",
+        "text": "Strona może pokazać asortyment, parametry i sposób uzyskania wyceny lub zamówienia."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Jak pokazać obszar dojazdu firmy z Kamienia Krajeńskiego?",
+        "a": "Wymień miejscowości lub gminy obsługiwane w praktyce i opisz, czy dojazd zależy od rodzaju zlecenia. Taka informacja jest konkretniejsza niż deklaracja działania w całym regionie."
+      },
+      {
+        "q": "Czy na stronie firmy turystycznej warto opisywać jeziora i park krajobrazowy?",
+        "a": "Można opisać położenie obiektu i rzeczywiste możliwości wypoczynku, pamiętając, by nie przypisywać firmie dostępu lub usług, których nie oferuje."
+      },
+      {
+        "q": "Jak ułatwić wycenę usług technicznych?",
+        "a": "Warto wskazać, jakie informacje są potrzebne, dodać prosty formularz i wyjaśnić, kiedy klient może spodziewać się odpowiedzi."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Kamień Krajeński",
+    "metaDescription": "Strona dla firmy z Kamienia Krajeńskiego: obsługa okolicznych gmin, zakres usług i zapytania.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://www.bip.kamienkrajenski.pl/42/informacja-o-gminie-kamien-krajenski.html"
+  },
+  {
+    "name": "Tuchola",
+    "slug": "tuchola",
+    "region": "kujawsko-pomorskie",
+    "district": "tucholski",
+    "commune": "Tuchola",
+    "lat": 53.5878,
+    "lng": 17.8591,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Tuchola i Bory Tucholskie",
+    "nearbyBig": "Chojnice",
+    "nearbyBigDistance": 23,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Bydgoszcz",
+    "nearby": [
+      {
+        "name": "Chojnice",
+        "slug": "chojnice",
+        "distance": 23
+      },
+      {
+        "name": "Brusy",
+        "slug": "brusy",
+        "distance": 22
+      },
+      {
+        "name": "Sępólno Krajeńskie",
+        "slug": "sepolno-krajenskie",
+        "distance": 19
+      },
+      {
+        "name": "Kamień Krajeński",
+        "slug": "kamien-krajenski",
+        "distance": 31
+      },
+      {
+        "name": "Człuchów",
+        "slug": "czluchow",
+        "distance": 37
+      },
+      {
+        "name": "Bydgoszcz",
+        "slug": "bydgoszcz",
+        "distance": 60
+      }
+    ],
+    "intro": "Tuchola jest ważnym ośrodkiem usługowym w Borach Tucholskich, gdzie z oferty korzystają zarówno mieszkańcy, jak i osoby planujące pobyt w regionie. Strona powinna szybko prowadzić do informacji potrzebnych obu grupom.",
+    "localContext": "Tuchola jest siedzibą powiatu tucholskiego w województwie kujawsko-pomorskim. Miasto leży w centralnej części Borów Tucholskich, w otoczeniu rozległych lasów i systemu wodnego Brdy. Dokumenty planistyczne gminy wskazują Tucholę jako lokalny ośrodek administracyjny i usługowy. To uzasadnia praktyczny nacisk na dostępność, mapę i informacje aktualne niezależnie od sezonu.",
+    "businessFocus": "Firmy w Tucholi mogą obsługiwać klientów lokalnych, turystów i przedsiębiorstwa z powiatu. Warto oznaczyć, które informacje są stałe, a które sezonowe: godziny, dostępność, rezerwacje lub trasy dojazdu. Dla usług całorocznych trzeba zachować widoczność oferty poza sezonem turystycznym.",
+    "sectors": [
+      {
+        "title": "Turystyka i aktywny wypoczynek",
+        "text": "Opis miejsca, dojazd, warunki korzystania i sezonowa dostępność pomagają zaplanować pobyt bez nadmiaru ogólnych haseł o regionie."
+      },
+      {
+        "title": "Usługi dla mieszkańców i firm",
+        "text": "Konkretna lista usług, obsługiwane miejscowości i sposób kontaktu prowadzą do zapytania niezależnie od pory roku."
+      },
+      {
+        "title": "Gastronomia i noclegi",
+        "text": "Menu, godziny, dostępność i zasady rezerwacji powinny być łatwe do odczytania na telefonie podczas podróży."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Wypożyczalnia lub przewodnik",
+        "text": "Informacje o trasach, sprzęcie, godzinach i rezerwacji pomagają przygotować wizytę oraz zmniejszają liczbę pytań organizacyjnych."
+      },
+      {
+        "title": "Firma usługowa z powiatu tucholskiego",
+        "text": "Wskazanie zasięgu dojazdu i rodzaju obsługiwanych zleceń pozwala klientowi szybko ocenić dopasowanie."
+      },
+      {
+        "title": "Pensjonat w Tucholi",
+        "text": "Galeria własnego obiektu, zasady pobytu, lokalizacja i kontakt ułatwiają porównanie noclegów."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Czy strona firmy w Tucholi powinna zmieniać się sezonowo?",
+        "a": "Jeśli sezon wpływa na godziny, dostępność lub ofertę, warto aktualizować te elementy. Podstawowe informacje o firmie powinny pozostać stabilne i łatwo dostępne przez cały rok."
+      },
+      {
+        "q": "Jak pokazać ofertę osobom odwiedzającym Bory Tucholskie?",
+        "a": "Podaj konkretne usługi, lokalizację, dojazd i zasady skorzystania. Ogólny opis regionu nie zastąpi informacji o tym, co faktycznie oferuje firma."
+      },
+      {
+        "q": "Czy można połączyć ofertę turystyczną i całoroczne usługi?",
+        "a": "Tak. Najlepiej rozdzielić je w menu i na stronie głównej, aby gość sezonowy i klient lokalny szybko znaleźli właściwą ścieżkę."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Tuchola",
+    "metaDescription": "Strony internetowe dla firm z Tucholi: oferta dla mieszkańców i osób odwiedzających Bory Tucholskie.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://www.tuchola.pl/strona/263-miasto-i-gmina"
+  },
+  {
+    "name": "Brusy",
+    "slug": "brusy",
+    "region": "pomorskie",
+    "district": "chojnicki",
+    "commune": "Brusy",
+    "lat": 53.8848,
+    "lng": 17.7191,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Brusy i Zabory",
+    "nearbyBig": "Chojnice",
+    "nearbyBigDistance": 24,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Gdańsk",
+    "nearby": [
+      {
+        "name": "Chojnice",
+        "slug": "chojnice",
+        "distance": 24
+      },
+      {
+        "name": "Tuchola",
+        "slug": "tuchola",
+        "distance": 22
+      },
+      {
+        "name": "Człuchów",
+        "slug": "czluchow",
+        "distance": 39
+      },
+      {
+        "name": "Czersk",
+        "slug": null,
+        "distance": 20
+      },
+      {
+        "name": "Kościerzyna",
+        "slug": null,
+        "distance": 42
+      },
+      {
+        "name": "Sępólno Krajeńskie",
+        "slug": "sepolno-krajenskie",
+        "distance": 34
+      }
+    ],
+    "intro": "Brusy leżą w południowej części Pomorza, w regionie Zaborów i w otoczeniu Borów Tucholskich. Strona firmy z tego obszaru powinna łączyć lokalną rozpoznawalność z praktycznym opisem usług i obsługi poza samym miastem.",
+    "localContext": "Brusy są miastem i siedzibą gminy miejsko-wiejskiej w powiecie chojnickim. Gmina leży w południowej części województwa pomorskiego, na południowych Kaszubach, w podregionie Zaborów. Przyrodniczy i kulturowy kontekst może być ważny dla usług turystycznych, noclegów czy gastronomii, ale pozostałe firmy powinny eksponować przede wszystkim swoją specjalizację.",
+    "businessFocus": "Część przedsiębiorstw z Brus działa w samym mieście, inne obsługują wsie i rozleglejszy obszar gminy. Strona powinna wskazać, jak klient może skorzystać z oferty: przyjechać, zamówić z dostawą, umówić usługę lub uzyskać wycenę. Sezonowe informacje należy aktualizować bez ukrywania stałego zakresu działalności.",
+    "sectors": [
+      {
+        "title": "Noclegi i rekreacja",
+        "text": "Warunki pobytu, lokalizacja, dostępność i kontakt powinny być przedstawione własnymi zdjęciami i aktualnymi informacjami, a nie samymi opisami regionu."
+      },
+      {
+        "title": "Usługi z dojazdem",
+        "text": "Zakres prac oraz obszar obsługi w mieście i gminie warto pokazać razem z prostym sposobem zgłoszenia zlecenia."
+      },
+      {
+        "title": "Lokalni producenci i handel",
+        "text": "Oferta, dostępność, sposób zamówienia i terminy odbioru pomagają klientowi zaplanować zakup."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Gospodarstwo agroturystyczne",
+        "text": "Mapa, zdjęcia obiektu, terminy i zasady rezerwacji odpowiadają na podstawowe pytania gości przed kontaktem."
+      },
+      {
+        "title": "Firma remontowa z Brus",
+        "text": "Przykłady własnych prac, etapy realizacji i obszar dojazdu pomagają zebrać bardziej konkretne zapytania."
+      },
+      {
+        "title": "Producent z regionu Zaborów",
+        "text": "Katalog i formularz zapytania mogą pokazać ofertę klientom, którzy nie odwiedzają punktu stacjonarnego."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Jak pokazać, że firma z Brus obsługuje także wsie w gminie?",
+        "a": "Wskaż konkretne miejscowości lub opisz zasięg, w którym firma regularnie działa. Dodaj informację, czy klient może skorzystać z usługi na miejscu, czy potrzebny jest dojazd."
+      },
+      {
+        "q": "Czy warto używać na stronie określeń Zabory i Bory Tucholskie?",
+        "a": "Tak, jeśli region ma znaczenie dla oferty lub pomaga klientowi zrozumieć położenie firmy. Nie zastępuje to jednak adresu, mapy i szczegółowego opisu usługi."
+      },
+      {
+        "q": "Jak aktualizować sezonową ofertę noclegu lub rekreacji?",
+        "a": "Najprościej wydzielić dostępność i sezonowe zasady w osobnej sekcji, którą właściciel może szybko zmienić. Stałe informacje o obiekcie powinny być oddzielone od terminowych komunikatów."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Brusy",
+    "metaDescription": "Strony internetowe dla firm z Brus i okolic Zaborów. Oferta, dostępność i kontakt dopasowane do lokalnego zasięgu.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://www.brusy.pl/turysta/poznaj-gmine-brusy"
+  },
+  {
+    "name": "Sępólno Krajeńskie",
+    "slug": "sepolno-krajenskie",
+    "region": "kujawsko-pomorskie",
+    "district": "sępoleński",
+    "commune": "Sępólno Krajeńskie",
+    "lat": 53.4519,
+    "lng": 17.5317,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Sępólno Krajeńskie i Krajna",
+    "nearbyBig": "Chojnice",
+    "nearbyBigDistance": 26,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Bydgoszcz",
+    "nearby": [
+      {
+        "name": "Chojnice",
+        "slug": "chojnice",
+        "distance": 26
+      },
+      {
+        "name": "Kamień Krajeński",
+        "slug": "kamien-krajenski",
+        "distance": 16
+      },
+      {
+        "name": "Tuchola",
+        "slug": "tuchola",
+        "distance": 19
+      },
+      {
+        "name": "Debrzno",
+        "slug": "debrzno",
+        "distance": 25
+      },
+      {
+        "name": "Człuchów",
+        "slug": "czluchow",
+        "distance": 30
+      },
+      {
+        "name": "Więcbork",
+        "slug": null,
+        "distance": 17
+      }
+    ],
+    "intro": "Sępólno Krajeńskie leży nad Jeziorem Sępoleńskim i pełni funkcję lokalnego centrum usługowego. Dobra strona firmy łączy informacje o mieście z jasnym zakresem działania w okolicznych miejscowościach Krajny.",
+    "localContext": "Sępólno Krajeńskie jest siedzibą powiatu sępoleńskiego i gminy miejsko-wiejskiej w północno-zachodniej części województwa kujawsko-pomorskiego. Miasto położone jest nad Jeziorem Sępoleńskim; przez gminę przebiegają także trasy łączące między innymi Tucholę, Więcbork, Kamień Krajeński i Bydgoszcz. Lokalna strona może ułatwić orientację w zasięgu usług bez deklarowania niepotwierdzonego oddziału.",
+    "businessFocus": "Klient może szukać tu zarówno lokalnego punktu, jak i wykonawcy obsługującego kilka gmin. Widoczny adres, godziny, obszar dojazdu i jasne CTA są szczególnie przydatne firmom, które łączą wizyty stacjonarne z pracą w terenie.",
+    "sectors": [
+      {
+        "title": "Usługi dla mieszkańców powiatu",
+        "text": "Podział oferty, dostępne terminy i obszar dojazdu pozwalają klientowi szybko określić, czy firma obsłuży jego miejscowość."
+      },
+      {
+        "title": "Gastronomia i wypoczynek nad jeziorem",
+        "text": "Aktualne godziny, menu, lokalizacja i rzeczywiste udogodnienia pomagają planować wizyty niezależnie od tego, czy klient jest mieszkańcem, czy gościem."
+      },
+      {
+        "title": "Handel i specjaliści",
+        "text": "Dane o dostępności, zapisie, asortymencie lub kwalifikacjach powinny być krótkie, konkretne i łatwe do sprawdzenia na telefonie."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Usługa z dojazdem po powiecie",
+        "text": "Formularz z miejscowością i krótkim opisem zadania pozwala od razu ustalić zakres obsługi."
+      },
+      {
+        "title": "Lokal gastronomiczny",
+        "text": "Menu, godziny, lokalizacja i rezerwacja pomagają klientowi zdecydować o wizycie przed wyjściem z domu."
+      },
+      {
+        "title": "Gabinet umawiający wizyty",
+        "text": "Informacje o specjalizacji, przebiegu wizyty i sposobie zapisu porządkują kontakt bez gromadzenia zbędnych danych."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Czy na stronie firmy z Sępólna Krajeńskiego warto wskazać sąsiednie miejscowości?",
+        "a": "Warto wymienić miejsca, w których firma rzeczywiście przyjmuje klientów lub realizuje zlecenia. To pomaga odbiorcy ocenić dostępność usługi i ogranicza nieporozumienia."
+      },
+      {
+        "q": "Jak połączyć informacje o stałej ofercie i sezonie nad jeziorem?",
+        "a": "Zachowaj osobny, aktualny komunikat o sezonie, a podstawowe godziny, ofertę i dane kontaktowe pokaż niezależnie od pory roku."
+      },
+      {
+        "q": "Czy formularz powinien pytać o szczegóły zlecenia?",
+        "a": "Tak, ale tylko o informacje potrzebne do pierwszej oceny. Krótki opis, lokalizacja i preferowana forma kontaktu zwykle wystarczą do rozpoczęcia rozmowy."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Sępólno Krajeńskie",
+    "metaDescription": "Strony internetowe dla firm z Sępólna Krajeńskiego i Krajny. Oferta, zasięg usług i kontakt.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://www.gmina-sepolno.pl/strona-2565-o_gminie.html"
+  },
+  {
+    "name": "Debrzno",
+    "slug": "debrzno",
+    "region": "pomorskie",
+    "district": "człuchowski",
+    "commune": "Debrzno",
+    "lat": 53.5364,
+    "lng": 17.2366,
+    "isCityCounty": false,
+    "isBigCity": false,
+    "localHeading": "Debrzno i okolice",
+    "nearbyBig": "Człuchów",
+    "nearbyBigDistance": 20,
+    "secondaryBig": null,
+    "secondaryBigDistance": null,
+    "regionCapital": "Gdańsk",
+    "nearby": [
+      {
+        "name": "Człuchów",
+        "slug": "czluchow",
+        "distance": 20
+      },
+      {
+        "name": "Złotów",
+        "slug": "zlotow",
+        "distance": 23
+      },
+      {
+        "name": "Kamień Krajeński",
+        "slug": "kamien-krajenski",
+        "distance": 17
+      },
+      {
+        "name": "Sępólno Krajeńskie",
+        "slug": "sepolno-krajenskie",
+        "distance": 25
+      },
+      {
+        "name": "Chojnice",
+        "slug": "chojnice",
+        "distance": 28
+      },
+      {
+        "name": "Czarne",
+        "slug": null,
+        "distance": 24
+      }
+    ],
+    "intro": "Debrzno łączy niewielki rynek miejski z sąsiedztwem jeziora Staw Miejski i rozległym obszarem gminy. Strona lokalnej firmy powinna precyzyjnie wyjaśniać, jak skorzystać z oferty i czy wymaga ona dojazdu.",
+    "localContext": "Debrzno jest miastem w powiecie człuchowskim, w województwie pomorskim. Przez miasto przepływa Debrzynka, a Staw Miejski w południowej części Debrzna jest miejscem rekreacji z infrastrukturą przy północnym brzegu. Ta informacja może być przydatna firmom turystycznym i gastronomicznym; pozostałe działalności powinny podkreślić własny zakres usług i obszar obsługi.",
+    "businessFocus": "Firmy z Debrzna często muszą jasno określić, czy obsługują wyłącznie miasto, gminę, czy też sąsiednie części powiatu. Na stronie warto pokazać dostępność, zasady dojazdu i przykłady prac, jeśli ich publikacja jest uzgodniona z klientami.",
+    "sectors": [
+      {
+        "title": "Wypoczynek i usługi sezonowe",
+        "text": "Jeśli oferta wiąże się ze Stawem Miejskim, podaj aktualne warunki skorzystania, lokalizację i sezonowe informacje potwierdzone przez firmę."
+      },
+      {
+        "title": "Serwis i wykonawcy",
+        "text": "Opis typowych zleceń, miejscowości obsługiwanych przez firmę i danych potrzebnych do wyceny porządkuje pierwszą rozmowę."
+      },
+      {
+        "title": "Handel i gastronomia",
+        "text": "Godziny, menu lub asortyment, kontakt i dojazd powinny być widoczne bez szukania ich w mediach społecznościowych."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Usługa mobilna w gminie Debrzno",
+        "text": "Informacja o dojeździe, obszarze i terminach pomaga klientowi sprawdzić dostępność zanim wyśle zapytanie."
+      },
+      {
+        "title": "Punkt gastronomiczny",
+        "text": "Aktualne menu i godziny, szczególnie w sezonie, są praktyczniejsze niż nieaktualny ogólny opis miasta."
+      },
+      {
+        "title": "Zakład rzemieślniczy",
+        "text": "Zdjęcia własnych realizacji, opis materiałów i jasny formularz mogą ułatwić przygotowanie wyceny."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Czy strona firmy z Debrzna powinna opisywać ofertę nad Stawem Miejskim?",
+        "a": "Tylko wtedy, gdy firma rzeczywiście świadczy tam usługi lub obsługuje odwiedzających. W takim przypadku podaj aktualną lokalizację, sezon i zasady skorzystania."
+      },
+      {
+        "q": "Jak opisać zasięg firmy działającej poza Debrznem?",
+        "a": "Podaj obszar, w którym firma regularnie realizuje zlecenia, i wskaż ewentualne warunki dojazdu. Nie deklaruj całego powiatu, jeśli nie odpowiada to faktycznej dostępności."
+      },
+      {
+        "q": "Jakie zdjęcia warto umieścić na stronie lokalnego wykonawcy?",
+        "a": "Najlepiej pokazać własny warsztat, zespół lub ukończone prace. Zdjęcia powinny przedstawiać rzeczywistą ofertę i nie ujawniać danych klientów bez ich zgody."
+      }
+    ],
+    "metaTitle": "Strony internetowe — Debrzno",
+    "metaDescription": "Strony dla firm z Debrzna: zakres prac, obsługiwany teren i informacje potrzebne przed kontaktem.",
+    "status": "published",
+    "researchDate": "2026-12-06",
+    "sourceUrl": "https://debrzno.pl/czas-wolny/jeziora-i-rzeki/"
   }
 ]

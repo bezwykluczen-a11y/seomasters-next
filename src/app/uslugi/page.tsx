@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Usługi SEO i tworzenie stron internetowych | SEOMASTERS',
-  description: 'Kompleksowe usługi SEO i tworzenie stron internetowych w Next.js. Pozycjonowanie, audyty, content marketing, link building i szybkie strony www.',
+  title: 'Usługi SEO dla firm | SEOMASTERS',
+  description: 'Pozycjonowanie stron, lokalne SEO, audyty, content marketing, SEO dla e-commerce i link building — zakres dobrany do celów firmy.',
   alternates: { canonical: 'https://seomasters.com.pl/uslugi' },
-  openGraph: { type: 'website', locale: 'pl_PL', url: 'https://seomasters.com.pl/uslugi', title: 'Usługi SEO i tworzenie stron internetowych | SEOMASTERS', description: 'Kompleksowe usługi SEO i tworzenie stron internetowych w Next.js. Pozycjonowanie, audyty, content marketing, link building i szybkie strony www.', siteName: 'SEOMASTERS' },
-  twitter: { card: 'summary_large_image', title: 'Usługi SEO i tworzenie stron internetowych | SEOMASTERS', description: 'Kompleksowe usługi SEO i tworzenie stron internetowych oraz pozycjonowanie.' },
+  openGraph: { type: 'website', locale: 'pl_PL', url: 'https://seomasters.com.pl/uslugi', title: 'Usługi SEO dla firm | SEOMASTERS', description: 'Pozycjonowanie stron, lokalne SEO, audyty, content marketing, SEO dla e-commerce i link building — zakres dobrany do celów firmy.', siteName: 'SEOMASTERS' },
+  twitter: { card: 'summary_large_image', title: 'Usługi SEO dla firm | SEOMASTERS', description: 'Pozycjonowanie, lokalne SEO, audyty, content marketing, SEO dla e-commerce i link building.' },
 };
 
 const webServices = [
@@ -19,37 +19,37 @@ const services = [
   {
     icon: '🔍',
     title: 'Pozycjonowanie stron',
-    desc: 'Skuteczne SEO dla firm każdej wielkości. Analizujemy konkurencję, dobieramy słowa kluczowe i budujemy widoczność w Google.',
+    desc: 'Priorytety techniczne, treści i monitoring widoczności uporządkowane w planie działań.',
     features: ['Audyt techniczny', 'Dobór słów kluczowych', 'Optymalizacja on-site', 'Miesięczne raporty'],
   },
   {
     icon: '📍',
-    title: 'Pozycjonowanie lokalne',
-    desc: 'Dominuj w Google Maps i lokalnych wynikach. Idealne dla firm obsługujących konkretne miasto lub region.',
+    title: 'Lokalne SEO',
+    desc: 'Ułatwiamy klientom z Twojego obszaru znalezienie firmy w Mapach Google i wynikach lokalnych.',
     features: ['Google Business Profile', 'Lokalne słowa kluczowe', 'Budowa lokalnych linków', 'Wizytówki w katalogach'],
   },
   {
     icon: '📊',
     title: 'Audyt SEO',
-    desc: 'Kompleksowy raport techniczny, analiza treści i profilu linków. Dowiedz się co blokuje wzrost Twojej strony.',
+    desc: 'Lista problemów uporządkowana według wpływu, wraz z rekomendacjami i kolejnością wdrożenia.',
     features: ['Analiza techniczna', 'Analiza treści', 'Analiza linków', 'Plan naprawczy'],
   },
   {
     icon: '✍️',
     title: 'Content marketing',
-    desc: 'Tworzymy treści, które pozycjonują się w Google i konwertują odwiedzających w klientów.',
+    desc: 'Planujemy treści pod pytania klientów i intencje wyszukiwania, z jasnym kolejnym krokiem.',
     features: ['Artykuły blogowe', 'Opisy usług', 'Teksty SEO', 'Strategia contentowa'],
   },
   {
-    icon: '💻',
-    title: 'Tworzenie stron internetowych',
-    desc: 'Projektujemy i budujemy szybkie strony w Next.js — nowoczesne, bezpieczne i gotowe do skutecznego pozycjonowania.',
-    features: ['Next.js i React', 'Projekt UI i UX', 'Core Web Vitals i SEO', 'Headless WordPress i integracje'],
+    icon: '🛒',
+    title: 'SEO dla e-commerce',
+    desc: 'Porządkujemy kategorie i karty produktów, by ułatwić wyszukiwarkom indeksowanie sklepu, a klientom znalezienie właściwej oferty.',
+    features: ['Struktura kategorii i produktów', 'Indeksowanie i duplikacja treści', 'Linkowanie wewnętrzne', 'Treści wspierające decyzje zakupowe'],
   },
   {
     icon: '🔗',
     title: 'Link building',
-    desc: 'Budujemy profil linków z wartościowych polskich i zagranicznych źródeł. Bezpiecznie i skutecznie.',
+    desc: 'Rozwijamy profil linków z kontrolą jakości źródeł i regularnym monitoringiem.',
     features: ['Linki z portali', 'Guest posting', 'Linki tematyczne', 'Monitoring linków'],
   },
 ];
@@ -61,7 +61,7 @@ export default function UslugiPage() {
       <section className="hero">
         <div className="container">
           <div className="hero-content">
-            <span className="badge">SEO, content i tworzenie stron</span>
+            <span className="badge">Pozycjonowanie, treści i widoczność lokalna</span>
             <h1>Usuń bariery, które<br />hamują <span className="highlight">wzrost firmy</span></h1>
             <p>Zacznij od diagnozy. Ustalimy, czy największy potencjał leży w technicznym SEO, treściach, lokalnej widoczności czy nowej stronie.</p>
             <div className="hero-buttons">
@@ -77,7 +77,7 @@ export default function UslugiPage() {
         <div className="container">
           <div className="section-header" id="kierunek">
             <h2>Wybierz problem, który chcesz rozwiązać</h2>
-            <p>SEO, content i szybka strona internetowa — wszystko dla wzrostu Twojej firmy</p>
+            <p>Dobierz obszar SEO do celu firmy: od widoczności lokalnej i treści po rozwój sklepu internetowego.</p>
           </div>
           <div className="services-grid">
             {services.map((s, i) => (

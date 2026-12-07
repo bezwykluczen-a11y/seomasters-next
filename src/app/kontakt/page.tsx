@@ -54,7 +54,7 @@ export default function KontaktPage() {
               <div className="contact-items">
                 <div className="contact-item">
                   <span className="contact-icon">📍</span>
-                  <div><strong>Adres</strong><p>Wałbrzych, Polska</p></div>
+                  <div><strong>Dane firmy</strong><p>HBWA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ<br />Św. Mikołaja 8 / 11, 50-125 Wrocław<br />KRS 0001093718 · NIP 8863032168</p></div>
                 </div>
                 <div className="contact-item">
                   <span className="contact-icon">📞</span>
@@ -87,6 +87,7 @@ export default function KontaktPage() {
               )}
 
               <form onSubmit={handleSubmit}>
+                <p className="form-privacy">Wysyłając formularz, przekazujesz dane administratorowi wskazanemu w <a href="/polityka-prywatnosci">Polityce prywatności</a>. Użyjemy ich, aby odpowiedzieć na Twoją wiadomość.</p>
                 <div className="form-group">
                   <label htmlFor="name">Imię i nazwisko</label>
                   <input type="text" id="name" name="name" placeholder="Jan Kowalski" required />
